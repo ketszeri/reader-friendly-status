@@ -1,7 +1,7 @@
 url: https://reader.ketszeri.hu/health
-status: up
-code: 200
-responseTime: 525
-lastUpdated: 2026-12-19T01:53:04.948Z
+status: down
+code: 530
+responseTime: 69
+lastUpdated: 2026-12-19T22:19:50.389Z
 startTime: 2026-10-21T18:33:58.492Z
 generator: Upptime <https://github.com/upptime/upptime>
